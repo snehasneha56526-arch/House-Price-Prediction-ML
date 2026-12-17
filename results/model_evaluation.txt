@@ -1,0 +1,6 @@
+HOUSE PRICE PREDICTION - MODEL RESULTS
+--------------------------------------
+MAE: 4.3467 lakhs
+MSE: 34.8284
+RMSE: 5.9016 lakhs
+R2 Score: 0.9566
